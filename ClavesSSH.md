@@ -16,7 +16,7 @@ Para saber cómo está clonado tu repo, ejecuta `git remote -v` dentro de la car
 ## Parte 1: Crear la clave SSH
 
 ### En Linux
-
+ytrsfg
 1. Comprueba si ya tienes una clave:
 
    ```bash
