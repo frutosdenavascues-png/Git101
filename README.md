@@ -1,8 +1,9 @@
 # Git101
 Yo no lo descargo porque ya lo tengo
+Pues ahora va a dar conflicto
 ## Flujo básico
  
-**clonar → rama → cambio → commit → push → pull request**
+**clonar → rama → cambio → commit → push → pull**
  
 ```bash
 git clone <url>
